@@ -1,0 +1,14 @@
+# Ignore all hidden folders
+.*/
+.*
+
+# But keep .gitignore
+!.gitignore
+
+# Logs
+logs
+*.log
+
+# Old code folder
+old-code
+
